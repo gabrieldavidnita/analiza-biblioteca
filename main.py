@@ -23,8 +23,8 @@ def main():
     print(total_zile(imprumuturi))
     print(total_zile([{'zile':3}, {'zile':4}]))
     print(total_zile([]))
-    print(total_pe(imprumuturi,'cititor')['Lavinia'])
     print(len(total_pe(imprumuturi,'cititor')))
+    print("=======================")
     print(total_pe(imprumuturi,'carte_id')[201])
     print(total_pe(imprumuturi,'carte_id')[203])
     print(total_pe(imprumuturi,'carte_id')[999])
@@ -83,6 +83,9 @@ def main():
     print(imprumuturi_orfane([],carti))
     print(len(imprumuturi_orfane(imprumuturi,[])))
     print(len(legate)+len(orfane))
+    print(raport(imprumuturi, carti, 'raport.csv') )
+    print(raport([], carti, 'gol.csv') )
+
 
 
 if __name__ == "__main__":
